@@ -6,9 +6,26 @@ This is a live, 45-minute exercise. You'll build a small piece of a realistic
 backend service in Go while sharing your screen, and then we'll talk through what
 you built. It's meant to feel like a normal working session, not a puzzle.
 
+## Installing Go
+
+You'll need **Go 1.22 or newer**. Run `go version` to check. If you don't have it,
+here's the quickest route for each OS:
+
+| OS      | Command                                           |
+|---------|---------------------------------------------------|
+| macOS   | `brew install go` (with [Homebrew](https://brew.sh)) |
+| Windows | `winget install GoLang.Go` (then open a new terminal) |
+| Linux   | `sudo snap install go --classic`                  |
+
+Avoid `apt install golang-go` and similar distro packages. They're often older
+than 1.22.
+
+If none of these work for you, download the installer for your OS from
+[go.dev/dl](https://go.dev/dl/) and follow [go.dev/doc/install](https://go.dev/doc/install).
+
 ## Before the session
 
-- Install **Go 1.22 or newer** (`go version` to check).
+- Install Go (see above) and confirm `go version` reports 1.22 or newer.
 - Set up the editor, terminal and AI tools you normally work with, and make sure
   they're working.
 - Clone this repo and confirm the starter code builds:
