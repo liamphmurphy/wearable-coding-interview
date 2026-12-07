@@ -14,19 +14,14 @@ func ev(id, user, typ string, value int, recordedAt, receivedAt string) string {
 	)
 }
 
-// ingestAll feeds lines to the aggregator, failing the test on any error,
-// and returns every alert produced along the way.
-func ingestAll(t *testing.T, a *Aggregator, lines ...string) []Alert {
+// ingestAll feeds lines to the aggregator, failing the test on any error.
+func ingestAll(t *testing.T, a *Aggregator, lines ...string) {
 	t.Helper()
-	var alerts []Alert
 	for _, l := range lines {
-		got, err := a.Ingest([]byte(l))
-		if err != nil {
+		if err := a.Ingest([]byte(l)); err != nil {
 			t.Fatalf("Ingest(%s): %v", l, err)
 		}
-		alerts = append(alerts, got...)
 	}
-	return alerts
 }
 
 func TestSummaries_SingleMinute(t *testing.T) {

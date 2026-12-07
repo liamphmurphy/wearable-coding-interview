@@ -3,8 +3,7 @@ package main
 import "errors"
 
 // Aggregator consumes raw feed lines, one at a time, in the order the server
-// received them. It builds per-user minute summaries and decides when to send
-// high heart-rate alerts.
+// received them, and builds per-user minute summaries.
 type Aggregator struct {
 	// TODO: your state here.
 }
@@ -15,12 +14,11 @@ func NewAggregator() *Aggregator {
 
 // Ingest processes one raw line from the feed.
 //
-// It returns the alerts that should be pushed to users right now (usually none).
 // If the line can't be used, it returns an error saying why; the caller logs it
 // and moves on to the next line.
-func (a *Aggregator) Ingest(line []byte) ([]Alert, error) {
+func (a *Aggregator) Ingest(line []byte) error {
 	// TODO
-	return nil, errors.New("not implemented")
+	return errors.New("not implemented")
 }
 
 // Summaries returns one Summary for every (user, minute) that has data,

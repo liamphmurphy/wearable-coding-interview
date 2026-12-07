@@ -2,7 +2,7 @@
 
 Welcome, and thanks for taking the time to interview with us!
 
-This is a live, 45-minute exercise. You'll build a small piece of a realistic
+This is a live, 45-minute session, intros included. You'll build a small piece of a realistic
 backend service in Go while sharing your screen, and then we'll talk through what
 you built. It's meant to feel like a normal working session, not a puzzle.
 
@@ -60,9 +60,10 @@ problem together at the start.
 
 | Time      | What happens                                                    |
 |-----------|-----------------------------------------------------------------|
+| ~10 min   | Intros and a quick chat                                         |
 | ~5 min    | Read the problem in [`pulse/README.md`](pulse/README.md), ask questions |
-| ~25 min   | Build it, thinking out loud as you go                           |
-| ~15 min   | Walk us through your code and decisions, plus a few what-if questions |
+| ~20 min   | Build it, thinking out loud as you go                           |
+| ~10 min   | Walk us through your code and decisions, plus a few what-if questions |
 
 ## Ground rules
 

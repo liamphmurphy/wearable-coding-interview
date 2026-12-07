@@ -24,6 +24,7 @@
 {"event_id": "evt_d32feb3e71", "device_id": "d_02", "user_id": "u_ben", "type": "steps", "value": 23, "recorded_at": "2026-03-14T09:02:50Z", "received_at": "2026-03-14T09:02:52Z"}
 {"event_id": "evt_f58d669cbe", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 72, "recorded_at": "2026-03-14T09:03:05Z", "received_at": "2026-03-14T09:03:07Z"}
 {"event_id": "evt_01fcd3fe22", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 89, "recorded_at": "2026-03-14T09:03:05Z", "received_at": "2026-03-14T09:03:09Z"}
+{"event_id": "evt_6ee7b3bb1c", "device_id": "d_02", "user_id": "u_ben", "type": "steps", "value": 71, "recorded_at": "2026-03-14T09:01:50Z", "received_at": "2026-03-14T09:03:19Z"}
 {"event_id": "evt_4248ac9ed3", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 90, "recorded_at": "2026-03-14T09:03:25Z", "received_at": "2026-03-14T09:03:26Z"}
 {"event_id": "evt_3772a07702", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 84, "recorded_at": "2026-03-14T09:03:25Z", "received_at": "2026-03-14T09:03:29Z"}
 {"event_id": "evt_21a278f64f", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 69, "recorded_at": "2026-03-14T09:03:45Z", "received_at": "2026-03-14T09:03:47Z"}
@@ -37,8 +38,8 @@
 {"event_id": "evt_ff6c15c0c8", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 73, "recorded_at": "2026-03-14T09:04:45Z", "received_at": "2026-03-14T09:04:49Z"}
 {"event_id": "evt_d080589ab0", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 87, "recorded_at": "2026-03-14T09:04:45Z", "received_at": "2026-03-14T09:05:00Z"}
 {"event_id": "evt_e9df469611", "device_id": "d_01", "user_id": "u_ana", "type": "steps", "value": 65, "recorded_at": "2026-03-14T09:04:50Z", "received_at": "2026-03-14T09:05:05Z"}
-{"event_id": "evt_4c24026cde", "device_id": "d_02", "user_id": "u_ben", "type": "steps", "value": 26, "recorded_at": "2026-03-14T09:04:50Z", "received_at": "2026-03-14T09:05:05Z"}
 {"event_id":"evt_trunc00001","device_id":"d_01","user_id":"u_ana","type":"heart_rate","val
+{"event_id": "evt_4c24026cde", "device_id": "d_02", "user_id": "u_ben", "type": "steps", "value": 26, "recorded_at": "2026-03-14T09:04:50Z", "received_at": "2026-03-14T09:05:05Z"}
 {"event_id": "evt_1f5125227c", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 78, "recorded_at": "2026-03-14T09:05:05Z", "received_at": "2026-03-14T09:05:06Z"}
 {"event_id": "evt_b9a2145128", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 135, "recorded_at": "2026-03-14T09:05:05Z", "received_at": "2026-03-14T09:05:07Z"}
 {"event_id": "evt_712da86a78", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 71, "recorded_at": "2026-03-14T09:05:25Z", "received_at": "2026-03-14T09:05:26Z"}
@@ -73,8 +74,8 @@
 {"event_id": "evt_29ca42db0b", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 129, "recorded_at": "2026-03-14T09:08:45Z", "received_at": "2026-03-14T09:08:46Z"}
 {"event_id": "evt_6af6744293", "device_id": "d_02", "user_id": "u_ben", "type": "steps", "value": 34, "recorded_at": "2026-03-14T09:08:50Z", "received_at": "2026-03-14T09:08:52Z"}
 {"event_id": "evt_529a279764", "device_id": "d_01", "user_id": "u_ana", "type": "steps", "value": 47, "recorded_at": "2026-03-14T09:08:50Z", "received_at": "2026-03-14T09:08:54Z"}
-{"event_id": "evt_7f2ed6cfc7", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 68, "recorded_at": "2026-03-14T09:09:05Z", "received_at": "2026-03-14T09:09:06Z"}
 {"event_id": "evt_nouser0001", "device_id": "d_02", "type": "steps", "value": 30, "recorded_at": "2026-03-14T09:06:50Z", "received_at": "2026-03-14T09:06:52Z"}
+{"event_id": "evt_7f2ed6cfc7", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 68, "recorded_at": "2026-03-14T09:09:05Z", "received_at": "2026-03-14T09:09:06Z"}
 {"event_id": "evt_922ce1e6af", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 126, "recorded_at": "2026-03-14T09:07:45Z", "received_at": "2026-03-14T09:09:15Z"}
 {"event_id": "evt_1a4c4555e1", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 141, "recorded_at": "2026-03-14T09:09:05Z", "received_at": "2026-03-14T09:09:20Z"}
 {"event_id": "evt_03d75e173e", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 72, "recorded_at": "2026-03-14T09:09:25Z", "received_at": "2026-03-14T09:09:27Z"}
@@ -93,6 +94,7 @@
 {"event_id": "evt_79317de23f", "device_id": "d_02", "user_id": "u_ben", "type": "steps", "value": 64, "recorded_at": "2026-03-14T09:10:50Z", "received_at": "2026-03-14T09:10:53Z"}
 {"event_id": "evt_ee9cd56481", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 146, "recorded_at": "2026-03-14T09:09:45Z", "received_at": "2026-03-14T09:11:02Z"}
 {"event_id": "evt_0749d0b7d5", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 144, "recorded_at": "2026-03-14T09:11:05Z", "received_at": "2026-03-14T09:11:06Z"}
+{"event_id": "evt_b339258e4d", "device_id": "d_02", "user_id": "u_ben", "type": "steps", "value": 68, "recorded_at": "2026-03-14T09:09:50Z", "received_at": "2026-03-14T09:11:06Z"}
 {"event_id": "evt_18ca6eaac8", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 82, "recorded_at": "2026-03-14T04:11:05-05:00", "received_at": "2026-03-14T09:11:07Z"}
 {"event_id": "evt_8f78e2978a", "device_id": "d_01", "user_id": "u_ana", "type": "steps", "value": 68, "recorded_at": "2026-03-14T09:09:50Z", "received_at": "2026-03-14T09:11:11Z"}
 {"event_id": "evt_2b20cf1cb8", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 146, "recorded_at": "2026-03-14T09:11:25Z", "received_at": "2026-03-14T09:11:27Z"}
@@ -108,9 +110,9 @@
 {"event_id": "evt_728e7eca0f", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 76, "recorded_at": "2026-03-14T04:12:45-05:00", "received_at": "2026-03-14T09:12:48Z"}
 {"event_id": "evt_fb82d2d59a", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 130, "recorded_at": "2026-03-14T09:12:45Z", "received_at": "2026-03-14T09:12:49Z"}
 {"event_id": "evt_a99ed5ebe1", "device_id": "d_02", "user_id": "u_ben", "type": "steps", "value": 21, "recorded_at": "2026-03-14T09:12:50Z", "received_at": "2026-03-14T09:12:51Z"}
+{"event_id": "evt_spo2000001", "device_id": "d_01", "user_id": "u_ana", "type": "spo2", "value": 97, "recorded_at": "2026-03-14T09:09:30Z", "received_at": "2026-03-14T09:09:31Z"}
 {"event_id": "evt_5f6b8a8806", "device_id": "d_01", "user_id": "u_ana", "type": "steps", "value": 69, "recorded_at": "2026-03-14T04:12:50-05:00", "received_at": "2026-03-14T09:12:53Z"}
 {"event_id": "evt_359309cc62", "device_id": "d_01", "user_id": "u_ana", "type": "steps", "value": 25, "recorded_at": "2026-03-14T04:11:50-05:00", "received_at": "2026-03-14T09:12:58Z"}
-{"event_id": "evt_spo2000001", "device_id": "d_01", "user_id": "u_ana", "type": "spo2", "value": 97, "recorded_at": "2026-03-14T09:09:30Z", "received_at": "2026-03-14T09:09:31Z"}
 {"event_id": "evt_d812cb504e", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 105, "recorded_at": "2026-03-14T09:13:05Z", "received_at": "2026-03-14T09:13:06Z"}
 {"event_id": "evt_df7ffe0297", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 70, "recorded_at": "2026-03-14T04:13:05-05:00", "received_at": "2026-03-14T09:13:07Z"}
 {"event_id": "evt_79bfbdabe8", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 80, "recorded_at": "2026-03-14T04:13:25-05:00", "received_at": "2026-03-14T09:13:27Z"}
@@ -129,9 +131,9 @@
 {"event_id": "evt_9273d7cee9", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 72, "recorded_at": "2026-03-14T04:14:45-05:00", "received_at": "2026-03-14T09:15:00Z"}
 {"event_id": "evt_250def9179", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 73, "recorded_at": "2026-03-14T04:15:05-05:00", "received_at": "2026-03-14T09:15:06Z"}
 {"event_id": "evt_134955a7b9", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 106, "recorded_at": "2026-03-14T09:15:05Z", "received_at": "2026-03-14T09:15:06Z"}
+
 {"event_id": "evt_e2786d3748", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 77, "recorded_at": "2026-03-14T04:15:25-05:00", "received_at": "2026-03-14T09:15:27Z"}
 {"event_id": "evt_68492545a1", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 101, "recorded_at": "2026-03-14T09:15:25Z", "received_at": "2026-03-14T09:15:28Z"}
-
 {"event_id": "evt_1599e3e9c8", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 72, "recorded_at": "2026-03-14T04:15:45-05:00", "received_at": "2026-03-14T09:15:46Z"}
 {"event_id": "evt_186d0f99f7", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 100, "recorded_at": "2026-03-14T09:15:45Z", "received_at": "2026-03-14T09:15:46Z"}
 {"event_id": "evt_fe21da8027", "device_id": "d_01", "user_id": "u_ana", "type": "steps", "value": 47, "recorded_at": "2026-03-14T04:15:50-05:00", "received_at": "2026-03-14T09:15:51Z"}
@@ -150,9 +152,9 @@
 {"event_id": "evt_98dff7e4c6", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 72, "recorded_at": "2026-03-14T04:17:25-05:00", "received_at": "2026-03-14T09:17:29Z"}
 {"event_id": "evt_428da8099f", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 84, "recorded_at": "2026-03-14T04:17:45-05:00", "received_at": "2026-03-14T09:17:47Z"}
 {"event_id": "evt_ab46c1114a", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 137, "recorded_at": "2026-03-14T09:17:45Z", "received_at": "2026-03-14T09:17:48Z"}
+{"event_id": "evt_badts00001", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 104, "recorded_at": "2026-03-14 09:13:05", "received_at": "2026-03-14T09:13:06Z"}
 {"event_id": "evt_efbacea67c", "device_id": "d_01", "user_id": "u_ana", "type": "steps", "value": 70, "recorded_at": "2026-03-14T04:17:50-05:00", "received_at": "2026-03-14T09:17:52Z"}
 {"event_id": "evt_e44aa5c9af", "device_id": "d_02", "user_id": "u_ben", "type": "steps", "value": 66, "recorded_at": "2026-03-14T09:17:50Z", "received_at": "2026-03-14T09:17:54Z"}
-{"event_id": "evt_badts00001", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 104, "recorded_at": "2026-03-14 09:13:05", "received_at": "2026-03-14T09:13:06Z"}
 {"event_id": "evt_9f0ba3d90f", "device_id": "d_02", "user_id": "u_ben", "type": "heart_rate", "value": 147, "recorded_at": "2026-03-14T09:18:05Z", "received_at": "2026-03-14T09:18:06Z"}
 {"event_id": "evt_d1afcc4f14", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 75, "recorded_at": "2026-03-14T04:18:05-05:00", "received_at": "2026-03-14T09:18:20Z"}
 {"event_id": "evt_a3e3e04d42", "device_id": "d_01", "user_id": "u_ana", "type": "heart_rate", "value": 84, "recorded_at": "2026-03-14T04:18:25-05:00", "received_at": "2026-03-14T09:18:26Z"}
