@@ -1,0 +1,52 @@
+# Go Coding Exercise
+
+Welcome, and thanks for taking the time to interview with us!
+
+This is a live, 45-minute exercise. You'll build a small piece of a realistic
+backend service in Go while sharing your screen, and then we'll talk through what
+you built. It's meant to feel like a normal working session, not a puzzle.
+
+## Before the session
+
+- Install **Go 1.22 or newer** (`go version` to check).
+- Set up the editor, terminal and AI tools you normally work with, and make sure
+  they're working.
+- Clone this repo and confirm the starter code builds:
+
+  ```sh
+  cd pulse
+  go build ./...
+  ```
+
+  `go test ./...` will **fail** on a fresh clone. That's expected: the starter
+  test exercises code you'll write during the session.
+
+You don't need to read ahead or prepare anything else. We'll go through the
+problem together at the start.
+
+## How the session runs
+
+| Time      | What happens                                                    |
+|-----------|-----------------------------------------------------------------|
+| ~5 min    | Read the problem in [`pulse/README.md`](pulse/README.md), ask questions |
+| ~25 min   | Build it, thinking out loud as you go                           |
+| ~15 min   | Walk us through your code and decisions, plus a few what-if questions |
+
+## Ground rules
+
+- **Use whatever tools you normally would,** including AI assistants, docs and
+  search. We care about whether you understand and can stand behind what you
+  ship, not whether you typed every line yourself.
+- **Think out loud.** We're more interested in how you reason about trade-offs
+  than in a finished solution. Unfinished but well-reasoned is a good outcome.
+- **Ask questions.** If something is unclear, ask, as you would with a teammate.
+  Some things are deliberately left for you to decide. When that happens, make a
+  reasonable call and tell us why.
+- **Standard library only,** please. No third-party modules.
+
+## What we're looking for
+
+- Code that's correct on messy, real-world input, not just the happy path
+- Clear, idiomatic Go that a teammate could pick up
+- Sensible decisions where the requirements are open, and the ability to explain them
+- Tests aimed at the cases most likely to break
