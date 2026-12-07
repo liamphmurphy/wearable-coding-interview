@@ -56,15 +56,6 @@ If none of these work for you, download the installer for your OS from
 You don't need to read ahead or prepare anything else. We'll go through the
 problem together at the start.
 
-## How the session runs
-
-| Time      | What happens                                                    |
-|-----------|-----------------------------------------------------------------|
-| ~10 min   | Intros and a quick chat                                         |
-| ~5 min    | Read the problem in [`pulse/README.md`](pulse/README.md), ask questions |
-| ~20 min   | Build it, thinking out loud as you go                           |
-| ~10 min   | Walk us through your code and decisions, plus a few what-if questions |
-
 ## Ground rules
 
 - **Use whatever tools you normally would,** including AI assistants, docs and
