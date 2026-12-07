@@ -15,7 +15,22 @@ here's the quickest route for each OS:
 |---------|---------------------------------------------------|
 | macOS   | `brew install go` (with [Homebrew](https://brew.sh)) |
 | Windows | `winget install GoLang.Go` (then open a new terminal) |
-| Linux   | `sudo snap install go --classic`                  |
+| Linux   | The `curl` commands below (any distro)            |
+
+**Linux.** This downloads the latest official release for your CPU
+(x86-64 or ARM64) into `/usr/local/go` and adds it to your `PATH`. If Go is
+already installed there, it's moved aside to `/usr/local/go.bak-<timestamp>`
+first, so nothing is deleted:
+
+```sh
+GO_VERSION=$(curl -fsSL 'https://go.dev/VERSION?m=text' | head -1)
+ARCH=$(uname -m | sed 's/x86_64/amd64/; s/aarch64/arm64/')
+if [ -d /usr/local/go ]; then sudo mv /usr/local/go "/usr/local/go.bak-$(date +%Y%m%d%H%M%S)"; fi
+curl -fsSL "https://go.dev/dl/${GO_VERSION}.linux-${ARCH}.tar.gz" | sudo tar -C /usr/local -xz
+echo 'export PATH=$PATH:/usr/local/go/bin' >> ~/.profile
+export PATH=$PATH:/usr/local/go/bin
+go version
+```
 
 Avoid `apt install golang-go` and similar distro packages. They're often older
 than 1.22.
